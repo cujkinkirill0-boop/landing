@@ -1,0 +1,17 @@
+/* Плавная прокрутка к якорям */
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 70px; }
+
+/* Свои цвета, чтобы отличалось от шаблона Bootstrap */
+body { background: #f6f1eb; color: #1d2433; font-family: Georgia, serif; }
+.navbar { background: #fff; }
+.box { border: 1px solid #e2ddd6; border-radius: 20px; background: #f6f1eb; }
+.num { width: 56px; height: 56px; border-radius: 50%; background: #1f4e5f; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 24px; }
+.banner { background: #1f4e5f; color: #fff; }
+
+/* Кнопка призыва: белый на тёмно-оранжевом, контраст 5.2 : 1 */
+.btn-accent, .btn-accent:hover { color: #fff; }
+.btn-accent { background: #c2410c; }
+.btn-accent:hover { background: #9a3412; }
+.stars { color: #9a3412; font-size: 20px; }
+.best { border: 3px solid #c2410c; }
